@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ROS2 build artefacts
+install/
+build/
+log/
+
+# Frontend generated artefacts
+node_modules/
+**/node_modules/
+**/dist/
+
+# Deployment/runtime artefacts
+deployment/logs/
+deployment/ota/release_metadata.env
+deployment/ota/*.tar.gz
+deployment/ota/*.sha256
+deployment/ota/*.sig
+simulation_reports/
+simulation_artifacts/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit
+.env
+*.pem
+*.key
+credentials.json
+.claude/
+
+# Cloned remote placeholder (not part of this repo)
+Bonbon-robot/
+
+# Runtime SQLite databases
+*.db

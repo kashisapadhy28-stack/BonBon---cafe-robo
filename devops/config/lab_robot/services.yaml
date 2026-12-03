@@ -1,0 +1,4 @@
+profile: lab_robot
+simulation: false
+services: [data_stores, safety, hal, vision, speech, ai, behavior, actuation, navigation, tts, operator_api]
+navigation: true
