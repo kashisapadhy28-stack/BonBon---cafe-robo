@@ -1,0 +1,27 @@
+# =============================================================================
+# BonBon LLM — Python Dependencies
+# LLM + Dialogue Orchestrator, RAG, Safety Guards, and ROS 2 Bridge
+# =============================================================================
+
+# ── Core Runtime & Modeling ───────────────────────────────────────────────────
+numpy>=1.24.0
+pydantic>=2.0.0
+ollama>=0.3.0
+
+# ── LangChain & LLM Orchestration ─────────────────────────────────────────────
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-ollama>=0.1.0
+
+# ── RAG Vector Store & Embeddings ─────────────────────────────────────────────
+chromadb>=0.4.0
+langchain-chroma>=0.1.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+
+# ── Testing & Code Quality ───────────────────────────────────────────────────
+pytest>=8.0.0
+pytest-cov>=4.1.0
+pytest-mock>=3.12.0
+flake8>=6.0.0

@@ -1,0 +1,18 @@
+behavior_engine_node:
+  ros__parameters:
+    # Operating mode: normal | child_safe | elderly | degraded | demo | emergency
+    operating_mode: normal
+
+    # Idle behavior tick interval (seconds between ambient gestures)
+    idle_period_sec: 15.0
+
+    # Maximum TTS characters from LLM-extracted speech
+    max_tts_chars: 200
+
+    # Whether to process LLM-source proposals (set false to disable LLM routing)
+    enable_llm_proposals: true
+
+    # Operator-alert deduplication cooldown (seconds). Repeat alerts of the
+    # same (type, subject) within this window are suppressed unless severity
+    # escalates.
+    operator_alert_cooldown_sec: 10.0
