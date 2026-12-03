@@ -1,0 +1,27 @@
+# ==============================================================================
+# Bonbon Service Robot — Vision AI & Perception Engine
+# Python Dependencies Specification (requirements.txt)
+# ==============================================================================
+
+# --- Core Computer Vision & Numerical Computing ---
+numpy>=1.24.0,<=2.0.0
+opencv-python>=4.6.0
+scipy>=1.10.0
+PyYAML>=6.0
+
+# --- Biometric Vault & Security (AES-GCM-256 / GDPR) ---
+cryptography>=41.0.0
+
+# --- System Observability & Hardware Telemetry ---
+psutil>=5.9.0
+
+# --- Optional AI/ML Detection Backends (YOLO & TensorRT/ONNX) ---
+# ultralytics>=8.0.0      # YOLOv8 / YOLOv11 Real-time Object Detection
+# onnxruntime>=1.15.0     # CPU / GPU ONNX Model Inference
+# insightface>=0.7.3      # High-accuracy Deep Face Recognition
+# deepface>=0.0.79        # Auxiliary Facial Feature Extraction
+
+# --- Automated Testing & Quality Assurance ---
+pytest>=7.4.0
+pytest-mock>=3.11.0
+pytest-cov>=4.1.0

@@ -1,0 +1,14 @@
+# ==============================================================================
+# Bonbon Service Robot — Vision AI (Full ML Suite Dependencies)
+# ==============================================================================
+
+-r requirements.txt
+
+# --- Deep Learning Object Detection & Neural Inference ---
+ultralytics>=8.0.0
+onnx>=1.14.0
+onnxruntime>=1.15.0
+
+# --- Advanced Biometrics & Facial Analysis ---
+insightface>=0.7.3
+deepface>=0.0.79
